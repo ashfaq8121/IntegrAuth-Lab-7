@@ -1,0 +1,16 @@
+{
+  "name": "integrauth-oidc-rp",
+  "version": "1.0.0",
+  "description": "A minimal OIDC Relying Party for IntegrAuth Lab, built on Cloudflare Workers with no auth libraries for the core flow.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "wrangler": "^3.78.0",
+    "vitest": "^2.1.1"
+  }
+}

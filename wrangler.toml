@@ -1,0 +1,13 @@
+name = "integrauth-oidc-rp"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Secrets (set with `wrangler secret put <NAME>`, or in .dev.vars for local dev):
+#   OIDC_CLIENT_ID       - client_id issued when you registered the app
+#   OIDC_CLIENT_SECRET   - client_secret shown once at registration
+#   SESSION_SECRET       - random 32+ byte string used to encrypt session/flow cookies
+#
+# Vars (safe to keep in this file, not secret):
+[vars]
+OIDC_ISSUER = "https://lab.integrauth.com"
+OIDC_REDIRECT_URI = "http://localhost:8787/callback"
