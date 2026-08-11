@@ -10,4 +10,4 @@ compatibility_date = "2024-11-01"
 # Vars (safe to keep in this file, not secret):
 [vars]
 OIDC_ISSUER = "https://lab.integrauth.com"
-OIDC_REDIRECT_URI = "http://localhost:8787/callback"
+OIDC_REDIRECT_URI =  "https://integrauth-oidc-rp.ashfaq-portfolio.workers.dev/callback" 
